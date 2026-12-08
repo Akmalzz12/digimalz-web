@@ -77,7 +77,7 @@ const DATA = {
  },
 
  "TopUp All Games": {
-    icon: "icon/nokos.png",
+    icon: "icon/games.png",
     unit: "Test",
     services: {
       "Test": { icon: "icon/.png", proses: "3-5", prices: { 10: 0 } },
