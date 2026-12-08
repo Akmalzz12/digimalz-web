@@ -6,6 +6,8 @@ const DATA = {
     icon: "icon/app.png",
     services: {
       "Followers Instagram": { icon: "icon/ig.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
+      "Likes Instagram": { icon: "icon/ig.png", unit: "likes", proses: "instant", prices: { 100: 30000, 200: 60000, 300: 90000, 400: 120000, 500: 150000, 1000: 300000  } },
+
   }
  },
   
