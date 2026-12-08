@@ -82,7 +82,7 @@ const DATA = {
 
 
 const DESCRIPTIONS = {
-  "Peningkatan Sosmed": {
+  "Social Media Buzzer": {
     "Followers Instagram": [
       {
         type: "paragraph",
