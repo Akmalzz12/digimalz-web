@@ -81,9 +81,11 @@ const DATA = {
     unit: "Test",
     services: {
       "Test": { icon: "icon/.png", proses: "3-5", prices: { 10: 0 } },
+
   }
  }
-},
+};
+
 // ============================================================
 
 // Deskripsi tiap layanan — terpisah dari data harga, nggak nyampur
