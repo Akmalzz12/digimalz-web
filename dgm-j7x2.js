@@ -74,8 +74,16 @@ const DATA = {
       "Region Singapore": { icon: "icon/singapore.png", prices: { 1: 2100000 } },
 
   }
+ },
+
+ "TopUp All Games": {
+    icon: "icon/nokos.png",
+    unit: "Test",
+    services: {
+      "Test": { icon: "icon/.png", proses: "3-5", prices: { 10: 0 } },
+  }
  }
-};
+},
 // ============================================================
 
 // Deskripsi tiap layanan — terpisah dari data harga, nggak nyampur
