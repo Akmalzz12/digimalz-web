@@ -1109,7 +1109,7 @@ function runNotice() {
     const textWidth = text.offsetWidth;
 
     let position = containerWidth;
-    const speed = 1;
+    const speed = 10;
 
     function moveText() {
       position -= speed;
