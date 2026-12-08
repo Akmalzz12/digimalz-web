@@ -83,23 +83,22 @@ const DESCRIPTIONS = {
     "Followers Instagram": [
       {
         type: "paragraph",
-        text: "Spotify Premium Family Plan adalah layanan berlangganan musik dan podcast untuk menikmati jutaan lagu tanpa iklan, dengan akses fitur premium seperti putar lagu sesuka hati dan download untuk didengarkan secara offline."
+        text: "Peningkatan jumlah followers Instagram dengan cara cepat. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin followersnya bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe akun (Pribadi, Kreator, & Bisnis)."
       },
       {
         type: "benefits",
         items: [
-          "Akun Private (Tidak Sharing)",
-          "Bebas Ganti Password",
-          "Support All Device",
-          "Bisa Perpanjang Akun yang Sama",
-          "Tidak Ada Iklan",
-          "Download Lagu Untuk Offline",
-          "Full Bergaransi"
+          "Permanen 100%",
+          "Dijamin aman 100%",
+          "Full Bergaransi",
+          "Proses Cepat",
+          "Followers real dari tim buzzer kami, bukan akun bot",
+          "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
         ]
       },
       {
         type: "note",
-        text: "Catatan: Akun private dari admin."
+        text: "Catatan: Proses hanya menggunakan username akun kalian."
       },
       {
         type: "paragraph",
