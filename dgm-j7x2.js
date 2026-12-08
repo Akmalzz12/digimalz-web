@@ -2,7 +2,7 @@
 const WA_NUMBER = "628553333529";
 
 const DATA = {
-  "Peningkatan Sosmed": {
+  "Social Media Buzzer": {
     icon: "icon/app.png",
     services: {
       "Followers Instagram": { icon: "icon/ig.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
