@@ -2,6 +2,13 @@
 const WA_NUMBER = "628553333529";
 
 const DATA = {
+  "Peningkatan Sosmed": {
+    icon: "icon/app.png",
+    services: {
+      "Followers Instagram": { icon: "icon/yt.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000 } },
+  }
+ },
+  
   "Streaming Apps": {
     icon: "icon/app.png",
     unit: "bulan",
