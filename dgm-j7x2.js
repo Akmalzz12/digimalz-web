@@ -106,6 +106,32 @@ const DESCRIPTIONS = {
         type: "paragraph",
         text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
       }
+    ],
+
+    "Likes Instagram": [
+      {
+        type: "paragraph",
+        text: "Peningkatan jumlah Likes Postingan Instagram dengan cara cepat & aman. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin Likes Postingan bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe postingan."
+      },
+      {
+        type: "benefits",
+        items: [
+          "Permanen 100%",
+          "Dijamin aman 100%",
+          "Full Bergaransi",
+          "Proses Cepat",
+          "Likes real dari tim buzzer kami, bukan akun bot",
+          "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
+        ]
+      },
+      {
+        type: "note",
+        text: "Catatan: Proses hanya menggunakan link postingan kalian."
+      },
+      {
+        type: "paragraph",
+        text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
+      }
     ]
   },
   
