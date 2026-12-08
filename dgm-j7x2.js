@@ -83,7 +83,7 @@ const DESCRIPTIONS = {
     "Followers Instagram": [
       {
         type: "paragraph",
-        text: "Peningkatan jumlah followers Instagram dengan cara cepat. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin followersnya bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe akun (Pribadi, Kreator, & Bisnis)."
+        text: "Peningkatan jumlah followers Instagram dengan cara cepat & aman. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin followersnya bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe akun (Pribadi, Kreator, & Bisnis)."
       },
       {
         type: "benefits",
