@@ -12,7 +12,7 @@ const DATA = {
   }
  },
   
-  "Streaming Apps": {
+  "Premium - Streaming Apps": {
     icon: "icon/streaming.png",
     unit: "bulan",
     services: {
@@ -33,7 +33,7 @@ const DATA = {
   }
  },
 
-  "Editing Apps": {
+  "Premium - Editing Apps": {
     icon: "icon/editing.png",
     unit: "bulan",
     services: {
@@ -46,7 +46,7 @@ const DATA = {
   }
  },
 
-  "Music Apps": {
+  "Premium - Music Apps": {
     icon: "icon/music.png",
     unit: "bulan",
     services: {
@@ -55,7 +55,7 @@ const DATA = {
   }
  },
 
-  "AI Apps": {
+  "Premium - AI Apps": {
     icon: "icon/ai.png",
     unit: "bulan",
     services: {
@@ -162,7 +162,7 @@ const DESCRIPTIONS = {
     ]
   },
   
-  "Streaming Apps": {
+  "Premium - Streaming Apps": {
     "YouTube": [
       {
         type: "paragraph",
@@ -536,7 +536,7 @@ const DESCRIPTIONS = {
     ]
   },
 
-  "Editing Apps": {
+  "Premium - Editing Apps": {
     "Canva": [
       {
         type: "paragraph",
@@ -690,7 +690,7 @@ const DESCRIPTIONS = {
     ]
   },
 
-  "Music Apps": {
+  "Premium - Music Apps": {
     "Spotify": [
       {
         type: "paragraph",
@@ -745,7 +745,7 @@ const DESCRIPTIONS = {
     ]
   },
 
-  "AI Apps": {
+  "Premium - AI Apps": {
     "ChatGPT Go": [
       {
         type: "paragraph",
