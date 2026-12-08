@@ -3,7 +3,7 @@ const WA_NUMBER = "628553333529";
 
 const DATA = {
   "Social Media Buzzer": {
-    icon: "icon/app.png",
+    icon: "icon/sosmed.png",
     services: {
       "Followers Instagram": { icon: "icon/ig.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
       "Likes Instagram": { icon: "icon/ig.png", unit: "likes", proses: "instant", prices: { 100: 30000, 200: 60000, 300: 90000, 400: 120000, 500: 150000, 1000: 300000  } },
@@ -13,7 +13,7 @@ const DATA = {
  },
   
   "Streaming Apps": {
-    icon: "icon/app.png",
+    icon: "icon/streaming.png",
     unit: "bulan",
     services: {
       "YouTube": { icon: "icon/yt.png", proses: "instant", prices: { 1: 14000 } },
@@ -34,7 +34,7 @@ const DATA = {
  },
 
   "Editing Apps": {
-    icon: "icon/app.png",
+    icon: "icon/editing.png",
     unit: "bulan",
     services: {
       "Canva": { icon: "icon/canva.png", proses: "instant", prices: { 1: 3000 } },
@@ -47,7 +47,7 @@ const DATA = {
  },
 
   "Music Apps": {
-    icon: "icon/app.png",
+    icon: "icon/music.png",
     unit: "bulan",
     services: {
       "Spotify": { icon: "icon/spotify.png", proses: "instant", prices: { 1: 19000 } },
@@ -56,7 +56,7 @@ const DATA = {
  },
 
   "AI Apps": {
-    icon: "icon/app.png",
+    icon: "icon/ai.png",
     unit: "bulan",
     services: {
       "ChatGPT Go": { icon: "icon/chatgpt.png", proses: "3-5", prices: { 3: 89000 } },
@@ -65,7 +65,7 @@ const DATA = {
  },
 
   "Nokos WhatsApp": {
-    icon: "icon/app.png",
+    icon: "icon/nokos.png",
     unit: "nomor",
     services: {
       "Region Indonesia": { icon: "icon/indonesia.png", prices: { 1: 10000 } },
