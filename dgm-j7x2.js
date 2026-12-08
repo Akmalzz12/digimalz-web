@@ -7,6 +7,7 @@ const DATA = {
     services: {
       "Followers Instagram": { icon: "icon/ig.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
       "Likes Instagram": { icon: "icon/ig.png", unit: "likes", proses: "instant", prices: { 100: 30000, 200: 60000, 300: 90000, 400: 120000, 500: 150000, 1000: 300000  } },
+      "Custom Komentar Instagram": { icon: "icon/ig.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
 
   }
  },
@@ -121,6 +122,32 @@ const DESCRIPTIONS = {
           "Full Bergaransi",
           "Proses Cepat",
           "Likes real dari tim buzzer kami, bukan akun bot",
+          "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
+        ]
+      },
+      {
+        type: "note",
+        text: "Catatan: Proses hanya menggunakan link postingan kalian."
+      },
+      {
+        type: "paragraph",
+        text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
+      }
+    ],
+
+    "Custom Komentar Instagram": [
+      {
+        type: "paragraph",
+        text: "Peningkatan jumlah komentar Instagram dengan cepat & praktis. Layanan ini sangat cocok untuk kamu para pelaku bisnis, UMKM, maupun content creator yang ingin meningkatkan interaksi pada postingan agar terlihat lebih ramai dan menarik perhatian audiens. Layanan ini bisa digunakan untuk berbagai jenis postingan Instagram."
+      },
+      {
+        type: "benefits",
+        items: [
+          "Permanen 100%",
+          "Dijamin aman 100%",
+          "Full Bergaransi",
+          "Proses Cepat",
+          "Akun komentar real dari tim buzzer kami, bukan akun bot",
           "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
         ]
       },
