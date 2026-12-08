@@ -5,7 +5,7 @@ const DATA = {
   "Peningkatan Sosmed": {
     icon: "icon/app.png",
     services: {
-      "Followers Instagram": { icon: "icon/yt.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000 } },
+      "Followers Instagram": { icon: "icon/yt.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
   }
  },
   
