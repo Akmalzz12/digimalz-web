@@ -172,7 +172,76 @@ const DESCRIPTIONS = {
         type: "paragraph",
         text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
       }
-    ]
+    ],
+
+    "Followers TikTok": [
+      {
+        type: "paragraph",
+        text: "Peningkatan jumlah followers TikTok dengan cara cepat & aman. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin followersnya bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe akun (Pribadi, Kreator, & Bisnis)."
+      },
+      {
+        type: "benefits",
+        items: [
+          "Permanen 100%",
+          "Dijamin aman 100%",
+          "Full Bergaransi",
+          "Proses Cepat",
+          "Followers real dari tim buzzer kami, bukan akun bot",
+          "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
+        ]
+      },
+      {
+        type: "note",
+        text: "Catatan: Proses hanya menggunakan username akun kalian."
+      },
+      {
+        type: "paragraph",
+        text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
+      }
+    ],
+
+    "Likes TikTok": [
+      {
+        type: "paragraph",
+        text: "Peningkatan jumlah Likes Postingan TikTok dengan cara cepat & aman. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin Likes Postingan bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe postingan."
+      },
+      {
+        type: "benefits",
+        items: [
+          "Permanen 100%",
+          "Dijamin aman 100%",
+          "Full Bergaransi",
+          "Proses Cepat",
+          "Likes real dari tim buzzer kami, bukan akun bot",
+          "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
+        ]
+      },
+      {
+        type: "note",
+        text: "Catatan: Proses hanya menggunakan link postingan kalian."
+      },
+      {
+        type: "paragraph",
+        text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
+      }
+    ],
+
+    "Custom Komentar TikTok": [
+      {
+        type: "paragraph",
+        text: "Peningkatan jumlah komentar TikTok dengan cepat & praktis. Layanan ini sangat cocok untuk kamu para pelaku bisnis, UMKM, maupun content creator yang ingin meningkatkan interaksi pada postingan agar terlihat lebih ramai dan menarik perhatian audiens. Layanan ini bisa digunakan untuk berbagai jenis postingan Instagram."
+      },
+      {
+        type: "benefits",
+        items: [
+          "Permanen 100%",
+          "Dijamin aman 100%",
+          "Full Bergaransi",
+          "Proses Cepat",
+          "Akun komentar real dari tim buzzer kami, bukan akun bot",
+          "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
+      ]
+    }
   },
   
   "Premium - Streaming": {
