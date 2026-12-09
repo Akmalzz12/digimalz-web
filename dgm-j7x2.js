@@ -240,6 +240,15 @@ const DESCRIPTIONS = {
           "Proses Cepat",
           "Akun komentar real dari tim buzzer kami, bukan akun bot",
           "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
+        ]
+      },
+      {
+        type: "note",
+        text: "Catatan: Proses hanya menggunakan link postingan kalian."
+      },
+      {
+        type: "paragraph",
+        text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
       }
     ]
   },
