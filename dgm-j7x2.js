@@ -240,8 +240,8 @@ const DESCRIPTIONS = {
           "Proses Cepat",
           "Akun komentar real dari tim buzzer kami, bukan akun bot",
           "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
-      ]
-    }
+      }
+    ]
   },
   
   "Premium - Streaming": {
