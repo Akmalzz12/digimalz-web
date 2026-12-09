@@ -8,6 +8,9 @@ const DATA = {
       "Followers Instagram": { icon: "icon/ig.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
       "Likes Instagram": { icon: "icon/ig.png", unit: "likes", proses: "instant", prices: { 100: 30000, 200: 60000, 300: 90000, 400: 120000, 500: 150000, 1000: 300000  } },
       "Custom Komentar Instagram": { icon: "icon/ig.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
+      "Followers TikTok": { icon: "icon/tt.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
+      "Likes TikTok": { icon: "icon/tt.png", unit: "likes", proses: "instant", prices: { 100: 30000, 200: 60000, 300: 90000, 400: 120000, 500: 150000, 1000: 300000  } },
+      "Custom Komentar TikTok": { icon: "icon/tt.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
 
   }
  },
