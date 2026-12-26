@@ -126,15 +126,15 @@ const DESCRIPTIONS = {
     "Followers Instagram (Bot)": [
       {
         type: "paragraph",
-        text: "SMART BUYYER MOHON DIBACA!! Layanan ini merupakan penambahan followers dengan akun bot/fake. Kualitas Followers pada layanan ini tidak permanen & dapat drop/turun dengan presentase yang berbeda-beda disetiap akun-nya."
+        text: "SMART BUYYER MOHON DIBACA!! Layanan ini merupakan penambahan followers menggunakan akun bot/fake. Kualitas Followers pada layanan ini tidak permanen & dapat drop/turun dengan presentase yang berbeda-beda disetiap akun-nya."
       },
       {
         type: "benefits",
         items: [
           "Tidak Permanen",
           "Dijamin aman 100%",
-          "Tidak Bergaransi",
-          "Proses Cepat",
+          "Tidak Bergaransi Apabila Turun",
+          "Proses Cepat Kilat",
           "Followers Bot/Fake",
           "Dikerjakan otomatis dari sistem"
         ]
