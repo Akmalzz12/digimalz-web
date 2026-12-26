@@ -1,0 +1,418 @@
+/* ==============================
+   TOMBOL TEMA (ikon bulan / matahari)
+============================== */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: auto;
+}
+
+@media (min-width: 769px) {
+  .nav-actions {
+    margin-left: 0;
+  }
+}
+
+.theme-btn {
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #038df2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.theme-btn:active {
+  transform: scale(0.92);
+}
+
+.theme-btn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.theme-btn .icon-sun {
+  display: none;
+}
+
+/* ==============================
+   TEMA GELAP
+   Aktif kalau <html data-theme="dark">
+============================== */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html[data-theme="dark"] .theme-btn {
+  color: #FFD166;
+}
+
+html[data-theme="dark"] .theme-btn .icon-moon {
+  display: none;
+}
+
+html[data-theme="dark"] .theme-btn .icon-sun {
+  display: block;
+}
+
+html[data-theme="dark"] body {
+  background: #0D1218;
+}
+
+/* ----- Navbar & menu ----- */
+html[data-theme="dark"] .navbar {
+  background: #121923;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  border-bottom: 1px solid #1F2937;
+}
+
+html[data-theme="dark"] .desktop-nav a,
+html[data-theme="dark"] .desktop-nav-link {
+  color: #A9B6C6;
+}
+
+html[data-theme="dark"] .desktop-nav a:hover,
+html[data-theme="dark"] .desktop-nav a.active,
+html[data-theme="dark"] .desktop-nav-link:hover {
+  color: #4DB0FF;
+}
+
+html[data-theme="dark"] .menu-overlay {
+  background: rgba(0, 0, 0, 0.55);
+}
+
+html[data-theme="dark"] .menu-panel {
+  background: #161D27;
+  box-shadow: -12px 0 35px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .menu-header {
+  border-bottom-color: #2A3646;
+}
+
+html[data-theme="dark"] .menu-header span,
+html[data-theme="dark"] .menu-header > span,
+html[data-theme="dark"] .menu-item strong {
+  color: #E6ECF3;
+}
+
+html[data-theme="dark"] .menu-close {
+  background: #1D2733;
+  color: #A9B6C6;
+}
+
+html[data-theme="dark"] .menu-close:hover {
+  background: #26323F;
+}
+
+html[data-theme="dark"] .menu-item:hover,
+html[data-theme="dark"] .menu-item:active {
+  background: #1D2733;
+}
+
+html[data-theme="dark"] .menu-icon {
+  background: #1D2733;
+  color: #4DB0FF;
+}
+
+html[data-theme="dark"] .menu-item small {
+  color: #7E8B9B;
+}
+
+/* ----- Form order ----- */
+html[data-theme="dark"] .order-box {
+  background: #161D27;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+html[data-theme="dark"] .order-box h2 {
+  color: #E6ECF3;
+}
+
+html[data-theme="dark"] .field label {
+  color: #A9B6C6;
+}
+
+html[data-theme="dark"] .dropdown-btn {
+  background: #1D2733;
+  color: #E6ECF3;
+  border-color: #2A3646;
+}
+
+html[data-theme="dark"] .dropdown-btn:hover {
+  border-color: #8B7FF5;
+}
+
+html[data-theme="dark"] .dropdown.locked .dropdown-btn:hover {
+  border-color: #2A3646;
+}
+
+html[data-theme="dark"] .dropdown-btn svg {
+  color: #A9B6C6;
+}
+
+html[data-theme="dark"] .dropdown-list {
+  background: #1D2733;
+  border-color: #2A3646;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .dropdown-list li {
+  color: #E6ECF3;
+}
+
+html[data-theme="dark"] .dropdown-list li:hover {
+  background: #26323F;
+}
+
+html[data-theme="dark"] .dropdown-list li.selected {
+  background: rgba(3, 141, 242, 0.18);
+  color: #4DB0FF;
+}
+
+html[data-theme="dark"] .dropdown-list li.selected:hover {
+  background: rgba(3, 141, 242, 0.26);
+}
+
+html[data-theme="dark"] .dropdown-list::-webkit-scrollbar-thumb {
+  background: #3A4859;
+}
+
+html[data-theme="dark"] .dropdown::after {
+  background: linear-gradient(to bottom, rgba(29, 39, 51, 0), rgba(29, 39, 51, 0.95));
+}
+
+/* Logo layanan: dikasih alas putih supaya logo gelap tetap terlihat.
+   Kalau tidak suka, hapus blok ini. */
+html[data-theme="dark"] .sm-icon {
+  background: #FFFFFF;
+  padding: 1px;
+  border-radius: 4px;
+}
+
+html[data-theme="dark"] .stepper button,
+html[data-theme="dark"] .testi-nav button {
+  background: #1D2733;
+  color: #9A8FFF;
+}
+
+html[data-theme="dark"] .stepper button:hover,
+html[data-theme="dark"] .testi-nav button:hover {
+  background: #26323F;
+}
+
+html[data-theme="dark"] .stepper span {
+  color: #E6ECF3;
+}
+
+html[data-theme="dark"] .price-box {
+  background: #1D2733;
+}
+
+html[data-theme="dark"] .price-box span:first-child {
+  color: #A9B6C6;
+}
+
+html[data-theme="dark"] .price-box span:last-child {
+  color: #FF6B70;
+}
+
+html[data-theme="dark"] .desc-card {
+  background: #1D2733;
+  border-left-color: #8B7FF5;
+}
+
+html[data-theme="dark"] .desc-card p {
+  color: #B8C4D2;
+}
+
+html[data-theme="dark"] .desc-note {
+  color: #7E8B9B;
+}
+
+html[data-theme="dark"] .benefit-list li::before {
+  color: #9A8FFF;
+}
+
+/* ----- Notice, kenapa kami, testimoni ----- */
+html[data-theme="dark"] .notice-bar {
+  background: #161D27;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .notice-content {
+  background: #161D27;
+}
+
+html[data-theme="dark"] .notice-js {
+  color: #C3CEDB;
+}
+
+html[data-theme="dark"] .why-title,
+html[data-theme="dark"] .testi-title,
+html[data-theme="dark"] .payment-title {
+  color: #E6ECF3;
+}
+
+html[data-theme="dark"] .why-card,
+html[data-theme="dark"] .testi-card {
+  background: #161D27;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="dark"] .why-card:hover {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+}
+
+html[data-theme="dark"] .why-icon {
+  background: rgba(108, 92, 231, 0.18);
+  color: #9A8FFF;
+}
+
+html[data-theme="dark"] .why-card h3,
+html[data-theme="dark"] .testi-info strong {
+  color: #E6ECF3;
+}
+
+html[data-theme="dark"] .why-card p,
+html[data-theme="dark"] .testi-info span {
+  color: #8E9BAB;
+}
+
+html[data-theme="dark"] .testi-text {
+  color: #B8C4D2;
+}
+
+html[data-theme="dark"] .testi-avatar {
+  background: #1D2733;
+}
+
+html[data-theme="dark"] .testi-dots span {
+  background: #2F3B4B;
+}
+
+html[data-theme="dark"] .testi-dots span.active {
+  background: #8B7FF5;
+}
+
+/* Kartu metode pembayaran tetap putih agar logo bank jelas */
+
+/* ----- Footer ----- */
+html[data-theme="dark"] .footer {
+  background: #121923;
+  color: #4DB0FF;
+}
+
+html[data-theme="dark"] .footer-brand p,
+html[data-theme="dark"] .footer-links a {
+  color: #8E9BAB;
+}
+
+html[data-theme="dark"] .footer-links a:hover {
+  color: #4DB0FF;
+}
+
+html[data-theme="dark"] .footer-links h3,
+html[data-theme="dark"] .footer-contact h3,
+html[data-theme="dark"] .footer-contact-item strong,
+html[data-theme="dark"] .footer-bottom strong {
+  color: #4DB0FF;
+}
+
+html[data-theme="dark"] .footer-contact-item small,
+html[data-theme="dark"] .footer-bottom {
+  color: #7E8B9B;
+}
+
+html[data-theme="dark"] .online-badge {
+  border-color: #121923;
+}
+
+/* ----- Popup ----- */
+html[data-theme="dark"] .rating-box,
+html[data-theme="dark"] .ad-popup,
+html[data-theme="dark"] .promo-pop {
+  background: #161D27;
+}
+
+html[data-theme="dark"] .rating-question,
+html[data-theme="dark"] .promo-pop h3 {
+  color: #E6ECF3;
+}
+
+html[data-theme="dark"] .rating-icon {
+  background: #1D2733;
+}
+
+html[data-theme="dark"] .rating-thanks,
+html[data-theme="dark"] .promo-pop p {
+  color: #A9B6C6;
+}
+
+html[data-theme="dark"] .rating-progress-track {
+  background: #2A3646;
+}
+
+html[data-theme="dark"] .promo-pop-icon {
+  background: rgba(3, 141, 242, 0.18);
+}
+
+html[data-theme="dark"] .promo-pop-info {
+  background: #1D2733;
+}
+
+html[data-theme="dark"] .promo-pop-info span {
+  color: #B8C4D2;
+}
+
+html[data-theme="dark"] .promo-pop-skip {
+  color: #7E8B9B;
+}
+
+/* ----- Voucher ----- */
+html[data-theme="dark"] .voucher {
+  background: #1B2531;
+}
+
+html[data-theme="dark"] .voucher-body {
+  border-left-color: #35506B;
+}
+
+html[data-theme="dark"] .voucher-info strong {
+  color: #4DB0FF;
+}
+
+html[data-theme="dark"] .voucher-info span {
+  color: #B8C4D2;
+}
+
+html[data-theme="dark"] .voucher-info small {
+  color: #8E9BAB;
+}
+
+html[data-theme="dark"] .voucher-info small.urgent,
+html[data-theme="dark"] .voucher-info small.warn {
+  color: #FF6B70;
+}
+
+html[data-theme="dark"] .voucher.applied {
+  background: #16283A;
+}
+
+html[data-theme="dark"] .voucher.applied .voucher-btn {
+  background: #16283A;
+  color: #4DB0FF;
+}
+
+html[data-theme="dark"] .voucher-saving {
+  color: #4AD58F;
+}
