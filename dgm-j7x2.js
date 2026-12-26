@@ -1001,6 +1001,8 @@ Object.keys(DATA).forEach(sm => {
   li.innerHTML = `<img src="${DATA[sm].icon}" alt="${sm}" class="sm-icon"><span>${sm}</span>`;
   li.addEventListener("click", () => {
     selectedSM = sm;
+    smList.querySelectorAll("li").forEach(x => x.classList.remove("selected"));
+li.classList.add("selected");
     smSelected.innerHTML = `<img src="${DATA[sm].icon}" alt="${sm}" class="sm-icon"> ${sm}`;
     smDropdown.classList.remove("open");
     smDropdown.classList.remove("attention");
@@ -1026,6 +1028,8 @@ Object.keys(DATA).forEach(sm => {
         : `<span>${sv}</span>`;
       liSv.addEventListener("click", () => {
         selectedService = sv;
+        svList.querySelectorAll("li").forEach(x => x.classList.remove("selected"));
+liSv.classList.add("selected");
         svSelected.innerHTML = serviceIcon
           ? `<img src="${serviceIcon}" alt="${sv}" class="sm-icon"> ${sv}`
           : sv;
