@@ -5,12 +5,12 @@ const DATA = {
   "Social Media Buzzer": {
     icon: "icon/sosmed.png",
     services: {
-      "Followers Instagram": { icon: "icon/ig.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
-      "Likes Instagram": { icon: "icon/ig.png", unit: "likes", proses: "instant", prices: { 100: 25000, 200: 50000, 300: 75000, 400: 100000, 500: 125000, 1000: 250000  } },
-      "Custom Komentar Instagram": { icon: "icon/ig.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
-      "Followers TikTok": { icon: "icon/tt.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
-      "Likes TikTok": { icon: "icon/tt.png", unit: "likes", proses: "instant", prices: { 100: 25000, 200: 50000, 300: 75000, 400: 100000, 500: 125000, 1000: 250000  } },
-      "Custom Komentar TikTok": { icon: "icon/tt.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
+      "Followers Instagram (Real)": { icon: "icon/ig.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
+      "Likes Instagram (Real)": { icon: "icon/ig.png", unit: "likes", proses: "instant", prices: { 100: 25000, 200: 50000, 300: 75000, 400: 100000, 500: 125000, 1000: 250000  } },
+      "Custom Komen Instagram (Real)": { icon: "icon/ig.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
+      "Followers TikTok (Real)": { icon: "icon/tt.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
+      "Likes TikTok (Real)": { icon: "icon/tt.png", unit: "likes", proses: "instant", prices: { 100: 25000, 200: 50000, 300: 75000, 400: 100000, 500: 125000, 1000: 250000  } },
+      "Custom Komen TikTok (Real)": { icon: "icon/tt.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
 
   }
  },
@@ -96,7 +96,7 @@ const DATA = {
 
 const DESCRIPTIONS = {
   "Social Media Buzzer": {
-    "Followers Instagram": [
+    "Followers Instagram (Real)": [
       {
         type: "paragraph",
         text: "Peningkatan jumlah followers Instagram dengan cara cepat & aman. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin followersnya bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe akun (Pribadi, Kreator, & Bisnis)."
@@ -122,7 +122,7 @@ const DESCRIPTIONS = {
       }
     ],
 
-    "Likes Instagram": [
+    "Likes Instagram (Real)": [
       {
         type: "paragraph",
         text: "Peningkatan jumlah Likes Postingan Instagram dengan cara cepat & aman. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin Likes Postingan bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe postingan."
@@ -148,7 +148,7 @@ const DESCRIPTIONS = {
       }
     ],
 
-    "Custom Komentar Instagram": [
+    "Custom Komen Instagram (Real)": [
       {
         type: "paragraph",
         text: "Peningkatan jumlah komentar Instagram dengan cepat & praktis. Layanan ini sangat cocok untuk kamu para pelaku bisnis, UMKM, maupun content creator yang ingin meningkatkan interaksi pada postingan agar terlihat lebih ramai dan menarik perhatian audiens. Layanan ini bisa digunakan untuk berbagai jenis postingan Instagram."
@@ -174,7 +174,7 @@ const DESCRIPTIONS = {
       }
     ],
 
-    "Followers TikTok": [
+    "Followers TikTok (Real)": [
       {
         type: "paragraph",
         text: "Peningkatan jumlah followers TikTok dengan cara cepat & aman. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin followersnya bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe akun (Pribadi, Kreator, & Bisnis)."
@@ -200,7 +200,7 @@ const DESCRIPTIONS = {
       }
     ],
 
-    "Likes TikTok": [
+    "Likes TikTok (Real)": [
       {
         type: "paragraph",
         text: "Peningkatan jumlah Likes Postingan TikTok dengan cara cepat & aman. Layanan ini sangat cocok untuk kamu para pelaku bisnis UMKM yang ingin Likes Postingan bertambah dengan cepat tanpa ribet. Layanan ini bisa untuk semua tipe postingan."
@@ -226,7 +226,7 @@ const DESCRIPTIONS = {
       }
     ],
 
-    "Custom Komentar TikTok": [
+    "Custom Komen TikTok (Real)": [
       {
         type: "paragraph",
         text: "Peningkatan jumlah komentar TikTok dengan cepat & praktis. Layanan ini sangat cocok untuk kamu para pelaku bisnis, UMKM, maupun content creator yang ingin meningkatkan interaksi pada postingan agar terlihat lebih ramai dan menarik perhatian audiens. Layanan ini bisa digunakan untuk berbagai jenis postingan Instagram."
