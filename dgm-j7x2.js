@@ -123,6 +123,32 @@ const DESCRIPTIONS = {
       }
     ],
 
+    "Followers Instagram (Bot)": [
+      {
+        type: "paragraph",
+        text: "SMART BUYYER MOHON DIBACA!! Layanan ini merupakan penambahan followers dengan akun bot/fake. Kualitas Followers pada layanan ini tidak permanen & dapat drop/turun dengan presentase yang berbeda-beda disetiap akun-nya."
+      },
+      {
+        type: "benefits",
+        items: [
+          "Tidak Permanen",
+          "Dijamin aman 100%",
+          "Tidak Bergaransi",
+          "Proses Cepat",
+          "Followers Bot/Fake",
+          "Dikerjakan otomatis dari sistem"
+        ]
+      },
+      {
+        type: "note",
+        text: "Catatan: Proses hanya menggunakan username akun kalian."
+      },
+      {
+        type: "paragraph",
+        text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
+      }
+    ],
+
     "Likes Instagram (Real)": [
       {
         type: "paragraph",
