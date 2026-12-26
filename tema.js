@@ -1,0 +1,77 @@
+// ============================================================
+// TEMA GELAP - Digimalz.id
+// Taruh di bagian paling bawah index.html (boleh di mana saja di antara script lain)
+// ============================================================
+(function () {
+  "use strict";
+
+  const KEY = "dgm_tema";
+  const root = document.documentElement;
+  let tombol = null;
+
+  const IKON =
+    // bulan (tampil saat tema terang)
+    '<svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>' +
+    // matahari (tampil saat tema gelap)
+    '<svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+      '<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>' +
+      '<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>' +
+      '<line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>' +
+      '<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+
+  function pilihanTersimpan() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+
+  function terapkan(gelap) {
+    if (gelap) root.setAttribute("data-theme", "dark");
+    else root.removeAttribute("data-theme");
+
+    // warna bilah alamat browser di HP
+    let meta = document.querySelector('meta[name="theme-color"]');
+    if (!meta) {
+      meta = document.createElement("meta");
+      meta.name = "theme-color";
+      document.head.appendChild(meta);
+    }
+    meta.content = gelap ? "#121923" : "#FFFFFF";
+
+    if (tombol) {
+      tombol.setAttribute("aria-pressed", gelap ? "true" : "false");
+      tombol.setAttribute("aria-label", gelap ? "Ganti ke tema terang" : "Ganti ke tema gelap");
+    }
+  }
+
+  function pasangTombol() {
+    const menuBtn = document.getElementById("menuBtn");
+    if (!menuBtn || !menuBtn.parentNode) return;
+
+    // bungkus tombol bulan + hamburger supaya selalu berdampingan di kanan
+    const bungkus = document.createElement("div");
+    bungkus.className = "nav-actions";
+
+    tombol = document.createElement("button");
+    tombol.type = "button";
+    tombol.className = "theme-btn";
+    tombol.innerHTML = IKON;
+
+    menuBtn.parentNode.insertBefore(bungkus, menuBtn);
+    bungkus.appendChild(tombol);
+    bungkus.appendChild(menuBtn);
+
+    terapkan(root.getAttribute("data-theme") === "dark");
+
+    tombol.addEventListener("click", function () {
+      const gelap = root.getAttribute("data-theme") !== "dark";
+      terapkan(gelap);
+      try { localStorage.setItem(KEY, gelap ? "dark" : "light"); } catch (e) {}
+    });
+  }
+
+  // tema yang tersimpan langsung dipakai
+  terapkan(pilihanTersimpan() === "dark");
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", pasangTombol);
+  else pasangTombol();
+})();
