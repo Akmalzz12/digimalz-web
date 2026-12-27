@@ -1054,20 +1054,28 @@ function getUnit() {
   return DATA[selectedSM].services[selectedService]?.unit || DATA[selectedSM].unit;
 }
 
+let qtyBatas = null;
+
 function formatQtyDisplay() {
   if (qty === null) { qtyValue.textContent = "-"; return; }
   const unit = getUnit();
   qtyLabel.textContent = ["bulan", "hari"].includes(unit) ? "Pilih Durasi" : "Tentukan Jumlah";
   qtyValue.textContent = unit ? `${qty} ${unit.charAt(0).toUpperCase() + unit.slice(1)}` : qty;
 
-  // Max order: tampil hanya kalau layanan punya `maks: ...` di DATA
-  const maks = DATA[selectedSM].services[selectedService].maks;
-  if (maks) {
-    const info = document.createElement("span");
-    info.className = "maks-info";
-    info.textContent = "Max order: " + Number(maks).toLocaleString("id-ID");
-    qtyLabel.appendChild(info);
+  // Min & Max order: tampil di bawah stepper, hanya yang diisi (min / maks) di DATA
+  if (!qtyBatas) {
+    qtyBatas = document.createElement("div");
+    qtyBatas.className = "qty-batas";
+    qtyStepper.insertAdjacentElement("afterend", qtyBatas);
   }
+  const svc = DATA[selectedSM].services[selectedService];
+  qtyBatas.innerHTML = "";
+  [["Min order", svc.min], ["Max order", svc.maks]].forEach(([nama, nilai]) => {
+    if (!nilai) return;
+    const el = document.createElement("span");
+    el.innerHTML = nama + ": <b>" + Number(nilai).toLocaleString("id-ID") + "</b>";
+    qtyBatas.appendChild(el);
+  });
 }
 
 // bangun HTML deskripsi sesuai urutan yang ditentukan
