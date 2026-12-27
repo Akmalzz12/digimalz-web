@@ -14,6 +14,7 @@ const DATA = {
       "Followers TikTok (Bot)": { icon: "icon/tt.png", unit: "followers", proses: "instant", prices: { 100: 5000, 200: 10000, 300: 15000, 400: 20000, 500: 25000, 1000: 40000, 2000: 80000, 3000: 120000, 4000: 160000, 5000: 200.000, 10000: 350000 } },
       "Likes TikTok (Real)": { icon: "icon/tt.png", unit: "likes", proses: "instant", prices: { 100: 15000, 200: 30000, 300: 45000, 400: 60000, 500: 75000, 1000: 150000 } },
       "Likes TikTok (Bot)": { icon: "icon/tt.png", unit: "likes", proses: "instant", prices: { 500: 7000, 1000: 14000, 1500: 21000, 2000: 28000, 2500: 35000, 5000: 70000  } },
+      "Views TikTok": { icon: "icon/tt.png", unit: "views", proses: "instant", prices: { 1000: 2500, 2000: 5000, 3000: 7500, 4000: 10000, 5000: 12500, 10000: 25000 } },
       "Custom Komen TikTok (Real)": { icon: "icon/tt.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
 
   }
