@@ -178,6 +178,32 @@ const DESCRIPTIONS = {
       }
     ],
 
+    "Likes Instagram (Bot)": [
+      {
+        type: "paragraph",
+        text: "SMART BUYYER MOHON DIBACA!! Layanan ini merupakan penambahan Likes menggunakan akun bot/fake. Kualitas Likes pada layanan ini tidak permanen & dapat drop/turun dengan presentase yang berbeda-beda disetiap akun-nya."
+      },
+      {
+        type: "benefits",
+        items: [
+          "Tidak Permanen",
+          "Dijamin aman 100%",
+          "Tidak Bergaransi Apabila Turun",
+          "Proses Cepat Kilat",
+          "Likes Bot/Fake",
+          "Dikerjakan otomatis dari sistem"
+        ]
+      },
+      {
+        type: "note",
+        text: "Catatan: Proses hanya menggunakan link postingan kalian."
+      },
+      {
+        type: "paragraph",
+        text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
+      }
+    ],
+
     "Custom Komen Instagram (Real)": [
       {
         type: "paragraph",
@@ -270,6 +296,32 @@ const DESCRIPTIONS = {
           "Proses Cepat",
           "Likes real dari tim buzzer kami, bukan akun bot",
           "Dikerjakan real manual satu-persatu oleh tim buzzer kami"
+        ]
+      },
+      {
+        type: "note",
+        text: "Catatan: Proses hanya menggunakan link postingan kalian."
+      },
+      {
+        type: "paragraph",
+        text: 'Dengan melakukan orderan Anda dianggap sudah memahami <a href="/sk" target="_blank" style="color: #038df2;">Syarat dan Ketentuan</a> Digimalz.id.'
+      }
+    ],
+
+    "Likes TikTok (Bot)": [
+      {
+        type: "paragraph",
+        text: "SMART BUYYER MOHON DIBACA!! Layanan ini merupakan penambahan Likes menggunakan akun bot/fake. Kualitas Likes pada layanan ini tidak permanen & dapat drop/turun dengan presentase yang berbeda-beda disetiap akun-nya."
+      },
+      {
+        type: "benefits",
+        items: [
+          "Tidak Permanen",
+          "Dijamin aman 100%",
+          "Tidak Bergaransi Apabila Turun",
+          "Proses Cepat Kilat",
+          "Likes Bot/Fake",
+          "Dikerjakan otomatis dari sistem"
         ]
       },
       {
