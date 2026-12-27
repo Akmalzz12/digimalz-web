@@ -417,3 +417,36 @@ html[data-theme="dark"] .voucher.applied .voucher-btn {
 html[data-theme="dark"] .voucher-saving {
   color: #4AD58F;
 }
+
+.status-toko {
+  margin-right: 4px;
+  padding: 4px 11px;
+  border: none;
+  border-radius: 999px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.status-toko.buka {
+  background: #E6F8EE;
+  color: #17995A;
+}
+
+.status-toko.tutup {
+  background: #FDECEC;
+  color: #D93036;
+}
+
+html[data-theme="dark"] .status-toko.buka {
+  background: rgba(74, 213, 143, 0.16);
+  color: #4AD58F;
+}
+
+html[data-theme="dark"] .status-toko.tutup {
+  background: rgba(255, 107, 112, 0.16);
+  color: #FF6B70;
+}
