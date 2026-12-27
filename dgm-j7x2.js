@@ -1059,6 +1059,15 @@ function formatQtyDisplay() {
   const unit = getUnit();
   qtyLabel.textContent = ["bulan", "hari"].includes(unit) ? "Pilih Durasi" : "Tentukan Jumlah";
   qtyValue.textContent = unit ? `${qty} ${unit.charAt(0).toUpperCase() + unit.slice(1)}` : qty;
+
+  // Max order: tampil hanya kalau layanan punya `maks: ...` di DATA
+  const maks = DATA[selectedSM].services[selectedService].maks;
+  if (maks) {
+    const info = document.createElement("span");
+    info.className = "maks-info";
+    info.textContent = "Max order: " + Number(maks).toLocaleString("id-ID");
+    qtyLabel.appendChild(info);
+  }
 }
 
 // bangun HTML deskripsi sesuai urutan yang ditentukan
