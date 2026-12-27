@@ -8,7 +8,7 @@
   // ====== STATUS BUKA / TUTUP (otomatis, jam WIB) ======
   const STATUS_TOKO = true;  // false = pil Buka/Tutup tidak ditampilkan
   const BUKA_JAM = 7;        // buka jam 07.00 WIB
-  const TUTUP_JAM = 24;      // tutup jam 24.00 (tengah malam) WIB
+  const TUTUP_JAM = 17;      // tutup jam 24.00 (tengah malam) WIB
   // =======================================================
 
   const KEY = "dgm_tema";
