@@ -5,9 +5,16 @@
 (function () {
   "use strict";
 
+  // ====== STATUS BUKA / TUTUP (otomatis, jam WIB) ======
+  const STATUS_TOKO = true;  // false = pil Buka/Tutup tidak ditampilkan
+  const BUKA_JAM = 7;        // buka jam 07.00 WIB
+  const TUTUP_JAM = 24;      // tutup jam 24.00 (tengah malam) WIB
+  // =======================================================
+
   const KEY = "dgm_tema";
   const root = document.documentElement;
   let tombol = null;
+  let statusEl = null;
 
   const IKON =
     // bulan (tampil saat tema terang)
@@ -19,6 +26,30 @@
       '<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>' +
       '<line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>' +
       '<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+
+  // Jam sekarang di WIB, apa pun zona waktu HP pengunjung
+  function jamWib() {
+    try {
+      const bagian = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Jakarta", hour: "numeric", hourCycle: "h23" })
+        .formatToParts(new Date());
+      return Number(bagian.find(function (x) { return x.type === "hour"; }).value);
+    } catch (e) {
+      return (new Date().getUTCHours() + 7) % 24;
+    }
+  }
+
+  function sedangBuka() {
+    const h = jamWib();
+    const tutup = TUTUP_JAM % 24;
+    return BUKA_JAM < tutup ? (h >= BUKA_JAM && h < tutup) : (h >= BUKA_JAM || h < tutup);
+  }
+
+  function perbaruiStatus() {
+    if (!statusEl) return;
+    const buka = sedangBuka();
+    statusEl.textContent = buka ? "Buka" : "Tutup";
+    statusEl.className = "status-toko " + (buka ? "buka" : "tutup");
+  }
 
   function pilihanTersimpan() {
     try { return localStorage.getItem(KEY); } catch (e) { return null; }
@@ -57,6 +88,22 @@
     tombol.innerHTML = IKON;
 
     menuBtn.parentNode.insertBefore(bungkus, menuBtn);
+
+    if (STATUS_TOKO) {
+      statusEl = document.createElement("button");
+      statusEl.type = "button";
+      statusEl.addEventListener("click", function () {
+        if (typeof showToast === "function") {
+          const f = function (n) { return ("0" + (n % 24)).slice(-2) + ".00"; };
+          showToast("Buka " + f(BUKA_JAM) + " - " + f(TUTUP_JAM) + " WIB");
+        }
+      });
+      bungkus.appendChild(statusEl);
+      perbaruiStatus();
+      setInterval(perbaruiStatus, 30000);
+      document.addEventListener("visibilitychange", perbaruiStatus);
+    }
+
     bungkus.appendChild(tombol);
     bungkus.appendChild(menuBtn);
 
