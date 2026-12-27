@@ -11,6 +11,7 @@ const DATA = {
       "Likes Instagram (Bot)": { icon: "icon/ig.png", unit: "likes", proses: "instant", prices: { 500: 5000, 1000: 10000, 1500: 15000, 2000: 20000, 2500: 25000, 5000: 50000, 10000: 100000 } },
       "Custom Komen Instagram (Real)": { icon: "icon/ig.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
       "Followers TikTok (Real)": { icon: "icon/tt.png", unit: "followers", proses: "instant", prices: { 100: 35000, 200: 70000, 300: 105000, 400: 140000, 500: 175000, 1000: 350000, 2000: 700000, 3000: 1050000 } },
+      "Followers TikTok (Bot)": { icon: "icon/tt.png", unit: "followers", proses: "instant", prices: { 100: 5000, 200: 10000, 300: 15000, 400: 20000, 500: 25000, 1000: 40000, 2000: 80000, 3000: 120000, 4000: 160000, 5000: 200.000, 10000: 350000 } },
       "Likes TikTok (Real)": { icon: "icon/tt.png", unit: "likes", proses: "instant", prices: { 100: 15000, 200: 30000, 300: 45000, 400: 60000, 500: 75000, 1000: 150000 } },
       "Likes TikTok (Bot)": { icon: "icon/tt.png", unit: "likes", proses: "instant", prices: { 500: 7000, 1000: 14000, 1500: 21000, 2000: 28000, 2500: 35000, 5000: 70000  } },
       "Custom Komen TikTok (Real)": { icon: "icon/tt.png", unit: "komentar", proses: "instant", prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
