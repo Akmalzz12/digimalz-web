@@ -7,8 +7,8 @@
 
   // ====== STATUS BUKA / TUTUP (otomatis, jam WIB) ======
   const STATUS_TOKO = true;  // false = pil Buka/Tutup tidak ditampilkan
-  const BUKA_JAM = 7;        // buka jam 07.00 WIB
-  const TUTUP_JAM = 23;      // tutup jam 24.00 (tengah malam) WIB
+  const BUKA_JAM = 8;        // buka jam 08.00 WIB
+  const TUTUP_JAM = 23;      // tutup jam 23.00 (tengah malam) WIB
   const PESAN_TUTUP = "Slow respon, diluar jam operasional kami"; // strip di bawah navbar saat tutup
   const FILE_STATUS = "/status.json";  // tutup mendadak: cukup edit file ini ("" = fitur mati)
   const PESAN_SEMENTARA = ""; // dipakai kalau "pesan" di file kosong. Isi "" = tanpa strip
