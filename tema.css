@@ -460,6 +460,10 @@ html[data-theme="dark"] .status-toko.tutup {
 
 .bar-tutup {
   display: none;
+  position: sticky;
+  top: 70px;              /* diatur otomatis oleh tema.js sesuai tinggi navbar */
+  z-index: 9998;          /* tepat di bawah navbar */
+  box-shadow: 0 2px 8px rgba(16, 21, 28, 0.12);
   padding: 5px 12px;
   background: #6B7686;
   color: #FFFFFF;
