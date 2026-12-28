@@ -135,7 +135,7 @@ const DESCRIPTIONS = {
       {
         type: "benefits",
         items: [
-          "Tidak Permanen",
+          "Tidak Permanen (Drop 1-30%)",
           "Dijamin aman 100%",
           "Tidak Bergaransi Apabila Turun",
           "Proses Cepat Kilat",
@@ -187,7 +187,6 @@ const DESCRIPTIONS = {
       {
         type: "benefits",
         items: [
-          "Tidak Permanen",
           "Dijamin aman 100%",
           "Tidak Bergaransi Apabila Turun",
           "Proses Cepat Kilat",
@@ -265,7 +264,7 @@ const DESCRIPTIONS = {
       {
         type: "benefits",
         items: [
-          "Tidak Permanen",
+          "Tidak Permanen (Drop 1-30%)",
           "Dijamin aman 100%",
           "Tidak Bergaransi Apabila Turun",
           "Proses Cepat Kilat",
@@ -317,7 +316,6 @@ const DESCRIPTIONS = {
       {
         type: "benefits",
         items: [
-          "Tidak Permanen",
           "Dijamin aman 100%",
           "Tidak Bergaransi Apabila Turun",
           "Proses Cepat Kilat",
