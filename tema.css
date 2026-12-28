@@ -18,7 +18,6 @@
 .theme-btn {
   width: 42px;
   height: 42px;
-  margin-right: -8px;
   padding: 0;
   border: none;
   border-radius: 50%;
@@ -418,6 +417,10 @@ html[data-theme="dark"] .voucher-saving {
   color: #4AD58F;
 }
 
+/* ==============================
+   PIL STATUS BUKA / TUTUP
+============================== */
+
 .status-toko {
   margin-right: 4px;
   padding: 4px 11px;
@@ -449,4 +452,28 @@ html[data-theme="dark"] .status-toko.buka {
 html[data-theme="dark"] .status-toko.tutup {
   background: rgba(255, 107, 112, 0.16);
   color: #FF6B70;
+}
+
+/* ==============================
+   STRIP "DI LUAR JAM OPERASIONAL" (hanya tampil saat tutup)
+============================== */
+
+.bar-tutup {
+  display: none;
+  padding: 5px 12px;
+  background: #6B7686;
+  color: #FFFFFF;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.bar-tutup.show {
+  display: block;
+}
+
+html[data-theme="dark"] .bar-tutup {
+  background: #3A4656;
 }
