@@ -17,6 +17,7 @@
   let tombol = null;
   let statusEl = null;
   let barEl = null;
+  let navbarEl = null;
 
   const IKON =
     // bulan (tampil saat tema terang)
@@ -46,12 +47,20 @@
     return BUKA_JAM < tutup ? (h >= BUKA_JAM && h < tutup) : (h >= BUKA_JAM || h < tutup);
   }
 
+  // Strip menempel tepat di bawah navbar, jadi posisinya mengikuti tinggi navbar
+  function selarasBar() {
+    if (barEl && navbarEl) barEl.style.top = navbarEl.offsetHeight + "px";
+  }
+
   function perbaruiStatus() {
     if (!statusEl) return;
     const buka = sedangBuka();
     statusEl.textContent = buka ? "Buka" : "Tutup";
     statusEl.className = "status-toko " + (buka ? "buka" : "tutup");
-    if (barEl) barEl.className = "bar-tutup" + (buka ? "" : " show");
+    if (barEl) {
+      barEl.className = "bar-tutup" + (buka ? "" : " show");
+      selarasBar();
+    }
   }
 
   function pilihanTersimpan() {
@@ -98,6 +107,10 @@
       barEl = document.createElement("div");
       barEl.textContent = PESAN_TUTUP;
       navbar.insertAdjacentElement("afterend", barEl);
+      navbarEl = navbar;
+      selarasBar();
+      window.addEventListener("resize", selarasBar);
+      window.addEventListener("load", selarasBar);
 
       statusEl = document.createElement("button");
       statusEl.type = "button";
