@@ -8,7 +8,7 @@
   // ====== STATUS BUKA / TUTUP (otomatis, jam WIB) ======
   const STATUS_TOKO = true;  // false = pil Buka/Tutup tidak ditampilkan
   const BUKA_JAM = 7;        // buka jam 07.00 WIB
-  const TUTUP_JAM = 23;      // tutup jam 24.00 (tengah malam) WIB
+  const TUTUP_JAM = 10;      // tutup jam 24.00 (tengah malam) WIB
   const PESAN_TUTUP = "Slow respon, diluar jam operasional kami"; // strip di bawah navbar saat tutup
   // =======================================================
 
