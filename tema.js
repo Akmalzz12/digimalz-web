@@ -8,8 +8,10 @@
   // ====== STATUS BUKA / TUTUP (otomatis, jam WIB) ======
   const STATUS_TOKO = true;  // false = pil Buka/Tutup tidak ditampilkan
   const BUKA_JAM = 7;        // buka jam 07.00 WIB
-  const TUTUP_JAM = 23;      // tutup jam 24.00 (tengah malam) WIB
-  const PESAN_TUTUP = "Slow respon, diluar jam operasional kami."; // strip di bawah navbar saat tutup
+  const TUTUP_JAM = 24;      // tutup jam 24.00 (tengah malam) WIB
+  const PESAN_TUTUP = "Slow respon, diluar jam operasional kami"; // strip di bawah navbar saat tutup
+  const FILE_STATUS = "/status.json";  // tutup mendadak: cukup edit file ini ("" = fitur mati)
+  const PESAN_SEMENTARA = ""; // dipakai kalau "pesan" di file kosong. Isi "" = tanpa strip
   // =======================================================
 
   const KEY = "dgm_tema";
@@ -18,6 +20,7 @@
   let statusEl = null;
   let barEl = null;
   let navbarEl = null;
+  let darurat = null;   // diisi dari status.json saat tutup mendadak aktif
 
   const IKON =
     // bulan (tampil saat tema terang)
@@ -41,7 +44,13 @@
     }
   }
 
+  // tutup mendadak aktif? (berhenti sendiri kalau lewat waktu "sampai")
+  function daruratAktif() {
+    return !!(darurat && (!darurat.sampai || Date.now() < darurat.sampai));
+  }
+
   function sedangBuka() {
+    if (daruratAktif()) return false;   // tutup mendadak menang atas jadwal
     const h = jamWib();
     const tutup = TUTUP_JAM % 24;
     return BUKA_JAM < tutup ? (h >= BUKA_JAM && h < tutup) : (h >= BUKA_JAM || h < tutup);
@@ -58,9 +67,35 @@
     statusEl.textContent = buka ? "Buka" : "Tutup";
     statusEl.className = "status-toko " + (buka ? "buka" : "tutup");
     if (barEl) {
-      barEl.className = "bar-tutup" + (buka ? "" : " show");
+      const teks = daruratAktif() ? darurat.pesan : PESAN_TUTUP;
+      barEl.textContent = teks;
+      // teks kosong ("") = strip tidak ditampilkan, pil Tutup tetap ada
+      barEl.className = "bar-tutup" + (!buka && teks ? " show" : "");
       selarasBar();
     }
+  }
+
+  // Baca status.json lalu perbarui tampilan. Gagal baca = pakai jadwal biasa.
+  function cekDarurat() {
+    if (!FILE_STATUS || typeof fetch !== "function") {
+      perbaruiStatus();
+      return Promise.resolve();
+    }
+    return fetch(FILE_STATUS + "?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && d.tutup === true) {
+          const sampai = d.sampai ? new Date(d.sampai).getTime() : 0;
+          darurat = {
+            pesan: (d.pesan && String(d.pesan).trim()) || PESAN_SEMENTARA,
+            sampai: isNaN(sampai) ? 0 : sampai
+          };
+        } else {
+          darurat = null;
+        }
+      })
+      .catch(function () { /* offline: pertahankan keadaan terakhir */ })
+      .then(perbaruiStatus);
   }
 
   function pilihanTersimpan() {
@@ -121,9 +156,10 @@
         }
       });
       bungkus.appendChild(statusEl);
-      perbaruiStatus();
-      setInterval(perbaruiStatus, 30000);
-      document.addEventListener("visibilitychange", perbaruiStatus);
+      perbaruiStatus();   // tampil dulu sesuai jadwal
+      cekDarurat();       // lalu cek status.json
+      setInterval(cekDarurat, 30000);
+      document.addEventListener("visibilitychange", cekDarurat);
     }
 
     bungkus.appendChild(tombol);
