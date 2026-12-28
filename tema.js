@@ -9,12 +9,14 @@
   const STATUS_TOKO = true;  // false = pil Buka/Tutup tidak ditampilkan
   const BUKA_JAM = 7;        // buka jam 07.00 WIB
   const TUTUP_JAM = 23;      // tutup jam 24.00 (tengah malam) WIB
+  const PESAN_TUTUP = "Slow respon, diluar jam operasional kami"; // strip di bawah navbar saat tutup
   // =======================================================
 
   const KEY = "dgm_tema";
   const root = document.documentElement;
   let tombol = null;
   let statusEl = null;
+  let barEl = null;
 
   const IKON =
     // bulan (tampil saat tema terang)
@@ -49,6 +51,7 @@
     const buka = sedangBuka();
     statusEl.textContent = buka ? "Buka" : "Tutup";
     statusEl.className = "status-toko " + (buka ? "buka" : "tutup");
+    if (barEl) barEl.className = "bar-tutup" + (buka ? "" : " show");
   }
 
   function pilihanTersimpan() {
@@ -87,9 +90,15 @@
     tombol.className = "theme-btn";
     tombol.innerHTML = IKON;
 
-    menuBtn.parentNode.insertBefore(bungkus, menuBtn);
+    const navbar = menuBtn.parentNode;
+    navbar.insertBefore(bungkus, menuBtn);
 
     if (STATUS_TOKO) {
+      // strip kecil di bawah navbar, hanya tampil saat tutup
+      barEl = document.createElement("div");
+      barEl.textContent = PESAN_TUTUP;
+      navbar.insertAdjacentElement("afterend", barEl);
+
       statusEl = document.createElement("button");
       statusEl.type = "button";
       statusEl.addEventListener("click", function () {
