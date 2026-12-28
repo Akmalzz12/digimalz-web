@@ -17,7 +17,7 @@ const DATA = {
       "Views TikTok": { icon: "icon/tt.png", unit: "views", proses: "instant", min: 1000, maks: 2147483647, prices: { 1000: 2500, 2000: 5000, 3000: 7500, 4000: 10000, 5000: 12500, 10000: 25000 } },
       "Custom Komen TikTok (Real)": { icon: "icon/tt.png", unit: "komentar", proses: "instant", min: 20, maks: 1000, prices: { 20: 15000, 40: 30000, 60: 45000, 80: 60000, 100: 75000 } },
       "Subscriber YouTube (Real)": { icon: "icon/yt.png", unit: "subscriber", proses: "instant", min: 100, maks: 2000, prices: { 100: 50000, 200: 100000, 300: 150000, 400: 200000, 500: 250000, 1000: 500000, 2000: 1000000 } },
-      "Likes YouTube (Real)": { icon: "icon/yt.png", unit: "likes", proses: "instant", min: 100, maks: 15000, prices: { 100: 25000, 200: 50000, 300: 75000, 400: 100000, 500: 125000, 1000: 250000 } },
+      "Likes YouTube (Real)": { icon: "icon/yt.png", unit: "likes", proses: "instant", min: 100, maks: 3000, prices: { 100: 25000, 200: 50000, 300: 75000, 400: 100000, 500: 125000, 1000: 250000 } },
 
   }
  },
